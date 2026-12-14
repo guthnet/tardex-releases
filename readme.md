@@ -30,13 +30,15 @@ Every station, with its in-game icon and level. Pick one to see what each level 
 
 ### Tasks
 
-Every task by trader. Each one shows its objectives (tick them off or count them up), the community wiki's guide, what it needs and what it unlocks. Finishing a task also finishes the ones before it.
+Every task, for one trader or all of them: what you can take now on the left, what you're doing on the right. Pick one to see its objectives pinned on the map, ticks and counts, the community wiki's guide, what it needs and what it unlocks.
+
+Tick the last objective and the task completes; its follow-ups start by themselves (Settings → Tasks turns that off). Finishing a task also finishes the ones before it. Turn SPLIT off for one list with a chip per state, and click a column header to sort.
 
 ![Tasks](screenshots/tasks.png)
 
-Turn the map on to see a task's objectives pinned on the map.
+Only tasks the game would really offer you count as available. A locked task says what it's waiting on: an earlier task, a loyalty level, meeting the trader in the Tour, a number of that trader's tasks done, or something the game opens itself.
 
-![Task on the map](screenshots/tasks-map.png)
+![Locked tasks](screenshots/tasks-locked.png)
 
 The planner puts every open objective on a map at once, and counts them per map, so you can pick the raid that gets the most done.
 
@@ -56,9 +58,9 @@ New Beginning's objectives for each prestige level, with ticks and counts. There
 
 ### Maps
 
-Every map, with place names. Drag to move, scroll to zoom. Buildings with floors, like Interchange's mall, show each floor on its own.
+Every map in full colour: paved roads, dirt tracks, rail, fences, trees, rock, water, buildings, locked rooms and stairs each have their own look, with place names on top. Drag to move, scroll to zoom. Buildings with floors, like Interchange's mall, show each floor on its own.
 
-![Interchange](screenshots/maps.png)
+![Customs](screenshots/maps.png)
 
 ![Interchange, 2nd floor](screenshots/maps-floor.png)
 
@@ -72,21 +74,34 @@ Crafts and barters show both ways: how to make or trade for the item, and what i
 
 ![Crafts and barters](screenshots/wiki-crafts.png)
 
-Alt+click (or Ctrl+right-click) any item anywhere in Tardex to slide out its Wiki page over the screen you're on. Click off it to put it away.
+Alt+click any item anywhere in Tardex to slide out its Wiki page over the screen you're on. Click off it to put it away.
 
 ![Wiki slide-out](screenshots/wiki-peek.png)
 
 ### Raid
 
-Opened from the reticle in the top bar. It follows the map you load into and lists only what matters there: open objectives, and what to bring to plant, mark or unlock. It can pop out into a small always-on-top window for a second monitor.
+Opened from the reticle in the top bar. It follows the map you load into and lists only what matters there: what to bring to plant, mark or unlock, and the open objectives, each task with a COMPLETE button to hand it in.
 
-When the raid ends, it asks "Found anything?" and lists the items you still need, with a + to count each one you found in raid.
+The rest of the screen is "Found anything?": every item you still need, REQUIRED for the tasks you've started and each station's next level, STOCKPILE for later. Double-click an item to count one found in raid, Ctrl+click to take one back, and hover it to see what it's for.
 
-![Found anything?](screenshots/raid-found.png)
+![Raid](screenshots/raid.png)
+
+Alt+click a task to slide out the whole of it, map and guide included, without leaving the raid.
+
+![Task slide-out](screenshots/raid-task-peek.png)
+
+It pops out into a small always-on-top window for a second monitor, switching between objectives and items.
+
+<p>
+  <img src="screenshots/raid-window.png" alt="Raid window: objectives" width="300">
+  <img src="screenshots/raid-window-items.png" alt="Raid window: items" width="300">
+</p>
 
 ### Settings and release notes
 
-Profiles for PvP, PvE and seasons, themes, game data and game log options, and TarkovTracker sync. After an update, What's New shows what changed; every version's notes are under **Settings → Release notes**.
+Profiles for PvP, PvE and seasons, themes, task options, TarkovTracker sync, game data and the game logs (Sync logs catches up on raids played while Tardex was closed). After an update, What's New shows what changed; every version's notes are under **Settings → About → Release notes**.
+
+Keyboard: Shift+C completes the task you have open (in the task slide-out, or picked on the Tasks screen). Shortcuts only work while Tardex is the window in front, and never while you're typing in a box. **Settings → Keyboard** lists them.
 
 ![Settings](screenshots/settings.png)
 
@@ -96,7 +111,7 @@ Profiles for PvP, PvE and seasons, themes, game data and game log options, and T
 2. Run it. If Windows says *"Windows protected your PC"*, click **More info → Run anyway**. Tardex isn't officially code-signed.
 3. Tardex will launch after installation. You can launch it from **Start → GuthNet → Tardex**.
 
-Needs Windows 10 or 11 (64-bit). Tardex finds the game folder through the launcher or Steam; if it can't, choose it in **Settings → Game logs**.
+Needs Windows 10 or 11 (64-bit). Tardex finds the game folder through the launcher or Steam; if it can't, choose it in **Settings → Game data**.
 
 Tardex updates itself. It checks for a new version as it starts and installs it before opening; if one comes out while Tardex is open, a bar at the top offers to restart into it.
 
