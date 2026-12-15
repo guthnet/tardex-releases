@@ -1,32 +1,71 @@
 # Tardex
 
-A raid assistant for EFT: your tasks, hideout and the items to keep, plus every item in the game, kept up to date from the game's log files.
+A raid assistant for EFT: your tasks, hideout and the items to keep, plus every item in the game, kept up to date from the game's log files while you play.
 
 Tardex only reads the game's log files, with sharing that never blocks the game. It never touches game memory, network traffic or game files. TarkovTracker.org sync is optional.
 
-![Home](screenshots/home.png)
+![Tasks finishing from the game's logs](screenshots/logs-toasts.png)
+
+## Highlights
+
+- **Tasks update themselves.** Start, finish or fail a task in game and Tardex has it a moment later, read from the game's own log files. Finishing a task ticks off the ones before it and starts the ones it opens. Every change comes with an undo.
+- **An In-Raid Overlay**, always on top, for a second monitor or a corner of the game: the map you loaded into, its open objectives, what to bring (keys, markers, items to plant), and a DONE button to hand a task in. Its text can be made bigger on its own, so it reads at a glance mid-raid.
+- **Count your loot in seconds.** After a raid, just start typing: "bake", Enter, and one Bakeezy is counted found in raid. No clicking around, no scrolling. What you counted this raid stays on top. Sort by what's needed, name or kind, and zoom the tiles or turn the names off for bigger pictures.
+- **Gunsmith shopping lists.** Every weapon-building task with its specifications, the parts it must carry and a full build, with who sells each part. Click the clipboard beside a part and paste it straight into the flea market's search.
+- **Every objective on the map.** Tasks pinned on full-colour maps, and a planner that counts open objectives per map so you can pick the raid that gets the most done. Multi-map tasks drop off a map once its part is done.
+- **Knows what you can actually take.** Loyalty levels, Tour trader meetings, earlier tasks: a locked task says exactly what it's waiting on.
+- **A complete item wiki.** Prices, the best trader, the level an item unlocks on the flea market (FLEA 25), where it spawns, crafts, barters and what it's needed for. Alt+click any item anywhere in Tardex to slide its page out.
+- **Notices you won't miss.** When the logs finish a task, a notice slides up at the bottom of the window, and of the overlay too, with OPEN and undo. The bell keeps every one from this session, and Settings' event log lists your last 25 changes to step back to.
+- **The story, step by step.** Every campaign chapter with the community wiki's guide for the step you're on, and the chapters you've started on Home.
+- **Made to be comfortable.** Bigger text for the main window and the overlay, zoomable item tiles, and mouse buttons 4 and 5 for back and forward.
+
+<p>
+  <img src="screenshots/raid-window.png" alt="In-Raid Overlay: objectives" width="260">
+  <img src="screenshots/raid-window-items.png" alt="In-Raid Overlay: items" width="260">
+  <img src="screenshots/raid-window-toast.png" alt="In-Raid Overlay: a task finished from the logs" width="260">
+</p>
 
 ## Features
 
 ### Updates itself while you play
 
-Tardex watches the game's log files. Tasks you start, finish or fail, the map you load into, and when a raid starts or ends all show up without you touching anything, each with a notice you can undo. PvP and PvE are kept apart.
+Tardex watches the game's log files. Tasks you start, finish or fail, the map you load into, and when a raid starts or ends all show up without you touching anything. Each change slides up a short notice at the bottom of the window (and of the In-Raid Overlay) saying what happened, with OPEN to slide out the task and an undo button. PvP and PvE are kept apart. Played while Tardex was closed? **Settings → Game data → Sync logs** catches up.
+
+Missed a notice? The bell in the top bar keeps every one from this session, with a count of the new ones. Undo works from there too; undoing an older change also takes back everything after it, so Tardex asks first. Click a notice to open **Settings → Event log**, your last 25 changes, each with undo back to it.
+
+![Notifications](screenshots/notifications.png)
+
+![Event log](screenshots/event-log.png)
 
 ### Home
 
-One screen for where you stand: your profile, a quick item look-up, the tasks you moved last, where to raid next, hideout and stash progress, the Collector, prestige, and each trader's loyalty level. Every tile opens its own screen.
+One screen for where you stand: your profile and each trader's loyalty level, prestige, a quick item look-up, every story chapter you've started with the step you're on, hideout, Gunsmith and stash progress, the Collector, where to raid next and the tasks you moved last. Every tile opens its own screen.
 
-### Stash
+![Home](screenshots/home.png)
 
-Every item a task or hideout level still needs, how many, and whether it must be found in raid. Pick one to see exactly what it's for. Keep your counts here and the rest of the app uses them.
+### Raid
 
-![Stash](screenshots/stash.png)
+Opened from the play arrow in the top bar. It follows the map you load into (Night Factory counts as Factory, Ground Zero 21+ as Ground Zero) and lists only what matters there: what to bring to plant, mark or unlock, and the open objectives, each task with DONE to hand it in. A task spread over several maps leaves a map once its part there is done.
 
-### Hideout
+The rest of the screen is ITEMS: every item you still need, REQUIRED for the tasks you've started and each station's next level, STOCKPILE for later. Sort them by what's needed, A–Z, the most needed or type, zoom the tiles with − and +, and untick LABELS to let each picture fill its tile.
 
-Every station, with its in-game icon and level. Pick one to see what each level needs: items with counts from your stash, and which stations or skills come first.
+![Pictures only](screenshots/raid-pictures.png)
 
-![Hideout](screenshots/hideout.png)
+![Raid](screenshots/raid.png)
+
+To count what you brought out, just type: the letters go to the find box with no click, the best match is outlined, **Enter** counts one found in raid and **Shift+Enter** takes one back. What you counted this raid moves to FOUND THIS RAID at the top. Double-click and Ctrl+click work too.
+
+![Type to find](screenshots/raid-find.png)
+
+Alt+click a task to slide out the whole of it, map and guide included, without leaving the raid.
+
+![Task slide-out](screenshots/raid-task-peek.png)
+
+The In-Raid Overlay is the same thing, small and always on top, switching between objectives and items, with its own sort, tile size and text size. Switching to ITEMS puts the cursor in the find box, so counting after a raid is type, Enter, done.
+
+<p>
+  <img src="screenshots/raid-window-large-text.png" alt="In-Raid Overlay with bigger text" width="300">
+</p>
 
 ### Tasks
 
@@ -43,6 +82,30 @@ Only tasks the game would really offer you count as available. A locked task say
 The planner puts every open objective on a map at once, and counts them per map, so you can pick the raid that gets the most done.
 
 ![Map planner](screenshots/planner.png)
+
+### Gunsmith
+
+Every weapon-building task in the order the game hands them out: the weapon, the specifications it has to meet, the parts it must carry, and the community wiki's build with who sells each part. The clipboard button copies a part's name, ready to paste into the flea market's search. DONE marks the task completed.
+
+![Gunsmith](screenshots/gunsmith.png)
+
+### Campaign
+
+Every story chapter, Tour to The Ticket, as one line of steps with the community wiki's guide beside the one you're on. Click a step to tick it and everything before it; DONE moves you on. Branches only some players take have NOT MY PATH, and the Tour steps that meet a trader open that trader's tasks.
+
+![Campaign](screenshots/campaign.png)
+
+### Stash
+
+Every item a task or hideout level still needs, how many, and whether it must be found in raid. Pick one to see exactly what it's for. Keep your counts here and the rest of the app uses them. Zoom and labels are kept per screen, so Stash and Collector can each have their own.
+
+![Stash](screenshots/stash.png)
+
+### Hideout
+
+Every station, with its in-game icon and level (WORKBENCH III). Pick one to see what each level needs: items with counts from your stash, and which stations or skills come first.
+
+![Hideout](screenshots/hideout.png)
 
 ### Collector
 
@@ -64,9 +127,13 @@ Every map in full colour: paved roads, dirt tracks, rail, fences, trees, rock, w
 
 ![Interchange, 2nd floor](screenshots/maps-floor.png)
 
+Turn on CACHES for cache runs: every buried barrel and ground cache on the map, on the Maps tab and in the planner.
+
+![Woods with caches](screenshots/maps-caches.png)
+
 ### Wiki
 
-Every item in the game. Search, browse by category and sort by value. An item's page shows its prices and the best trader to sell to, what tasks and hideout levels need it, and where to find it: the containers it turns up in, spots by map, bosses that usually carry it and tasks that reward it. Keys show what they unlock and what's behind the door.
+Every item in the game. Search, browse by category and sort by value. An item's page shows its prices, the best trader to sell to, and the PMC level it unlocks on the flea market (FLEA 25); what tasks and hideout levels need it; and where to find it: the containers it turns up in, spots by map, bosses that usually carry it and tasks that reward it. Keys show what they unlock and what's behind the door.
 
 ![Wiki](screenshots/wiki.png)
 
@@ -78,30 +145,11 @@ Alt+click any item anywhere in Tardex to slide out its Wiki page over the screen
 
 ![Wiki slide-out](screenshots/wiki-peek.png)
 
-### Raid
-
-Opened from the reticle in the top bar. It follows the map you load into and lists only what matters there: what to bring to plant, mark or unlock, and the open objectives, each task with a COMPLETE button to hand it in.
-
-The rest of the screen is "Found anything?": every item you still need, REQUIRED for the tasks you've started and each station's next level, STOCKPILE for later. Double-click an item to count one found in raid, Ctrl+click to take one back, and hover it to see what it's for.
-
-![Raid](screenshots/raid.png)
-
-Alt+click a task to slide out the whole of it, map and guide included, without leaving the raid.
-
-![Task slide-out](screenshots/raid-task-peek.png)
-
-It pops out into a small always-on-top window for a second monitor, switching between objectives and items.
-
-<p>
-  <img src="screenshots/raid-window.png" alt="Raid window: objectives" width="300">
-  <img src="screenshots/raid-window-items.png" alt="Raid window: items" width="300">
-</p>
-
 ### Settings and release notes
 
-Profiles for PvP, PvE and seasons, themes, task options, TarkovTracker sync, game data and the game logs (Sync logs catches up on raids played while Tardex was closed). After an update, What's New shows what changed; every version's notes are under **Settings → About → Release notes**.
+Profiles for PvP, PvE and seasons, themes and text size, task options, TarkovTracker sync, the event log, game data and the game logs. After an update, What's New shows what changed; every version's notes are under **Settings → About → Release notes**.
 
-Keyboard: Shift+C completes the task you have open (in the task slide-out, or picked on the Tasks screen). Shortcuts only work while Tardex is the window in front, and never while you're typing in a box. **Settings → Keyboard** lists them.
+Keyboard and mouse: Shift+C completes the task you have open; on the raid view, type to find an item, Enter to count it, Shift+Enter to take one back. Mouse buttons 4 and 5, or Alt+Left and Alt+Right, go back and forward; back closes a slide-out first. Shortcuts only work while Tardex is the window in front, and never while you're typing in a box. **Settings → Keyboard** lists them all.
 
 ![Settings](screenshots/settings.png)
 
