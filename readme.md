@@ -8,12 +8,12 @@ Tardex only reads the game's log files, with sharing that never blocks the game.
 
 ## Highlights
 
-- **Tasks update themselves.** Start, finish or fail a task in game and Tardex has it a moment later, read from the game's own log files. Finishing a task ticks off the ones before it and starts the ones it opens. Every change comes with an undo.
+- **Tasks update themselves.** Start, finish or fail a task in game and Tardex has it a moment later, read from the game's own log files, and so are transits taken mid-raid. Finishing a task ticks off the ones before it, and if the next one waits on your level or a trader's loyalty, Tardex asks so you can set it in one click. Every change comes with an undo.
 - **An In-Raid Overlay**, always on top, for a second monitor or a corner of the game: the map you loaded into, its open objectives, what to bring (keys, markers, items to plant), and a DONE button to hand a task in. Its text can be made bigger on its own, so it reads at a glance mid-raid.
 - **Count your loot in seconds.** After a raid, just start typing: "bake", Enter, and one Bakeezy is counted found in raid. No clicking around, no scrolling. What you counted this raid stays on top. Sort by what's needed, name or kind, and zoom the tiles or turn the names off for bigger pictures.
 - **Gunsmith shopping lists.** Every weapon-building task with its specifications, the parts it must carry and a full build, with who sells each part. Click the clipboard beside a part and paste it straight into the flea market's search.
 - **Every objective on the map.** Tasks pinned on full-colour maps, and a planner that counts open objectives per map so you can pick the raid that gets the most done. Multi-map tasks drop off a map once its part is done.
-- **Knows what you can actually take.** Loyalty levels, Tour trader meetings, earlier tasks: a locked task says exactly what it's waiting on.
+- **Knows what you can actually take.** Loyalty levels, Tour trader meetings, earlier tasks: a locked task says exactly what it's waiting on. Each task shows the keys it needs, its rewards and the tasks it opens.
 - **A complete item wiki.** Prices, the best trader, the level an item unlocks on the flea market (FLEA 25), where it spawns, crafts, barters and what it's needed for. Alt+click any item anywhere in Tardex to slide its page out.
 - **Notices you won't miss.** When the logs finish a task, a notice slides up at the bottom of the window, and of the overlay too, with OPEN and undo. The bell keeps every one from this session, and Settings' event log lists your last 25 changes to step back to.
 - **The story, step by step.** Every campaign chapter with the community wiki's guide for the step you're on, and the chapters you've started on Home.
@@ -39,13 +39,13 @@ Missed a notice? The bell in the top bar keeps every one from this session, with
 
 ### Home
 
-One screen for where you stand: your profile and each trader's loyalty level, prestige, a quick item look-up, every story chapter you've started with the step you're on, hideout, Gunsmith and stash progress, the Collector, where to raid next and the tasks you moved last. Every tile opens its own screen.
+One screen for where you stand: your profile and each trader's loyalty level, prestige, a quick item look-up, every story chapter you've started with the step you're on, Gunsmith and stash progress, the hideout with every item its stations' next levels take (each item once, with how many in all; hover for which station), the Collector, where to raid next and the tasks you moved last. Every tile opens its own screen.
 
 ![Home](screenshots/home.png)
 
 ### Raid
 
-Opened from the play arrow in the top bar. It follows the map you load into (Night Factory counts as Factory, Ground Zero 21+ as Ground Zero) and lists only what matters there: what to bring to plant, mark or unlock, and the open objectives, each task with DONE to hand it in. A task spread over several maps leaves a map once its part there is done.
+Opened from the play arrow in the top bar. It follows the map you load into (Night Factory counts as Factory, Ground Zero 21+ as Ground Zero) and lists only what matters there: what to bring to plant, mark or unlock, and the open objectives, each task with DONE to hand it in. A task spread over several maps leaves a map once its part there is done. Take a transit and its objective ticks itself, and the raid view moves to the map you arrive on; objectives after a transit wait until you've taken it.
 
 The rest of the screen is ITEMS: every item you still need, REQUIRED for the tasks you've started and each station's next level, STOCKPILE for later. Sort them by what's needed, A–Z, the most needed or type, zoom the tiles with − and +, and untick LABELS to let each picture fill its tile.
 
@@ -69,9 +69,9 @@ The In-Raid Overlay is the same thing, small and always on top, switching betwee
 
 ### Tasks
 
-Every task, for one trader or all of them: what you can take now on the left, what you're doing on the right. Pick one to see its objectives pinned on the map, ticks and counts, the community wiki's guide, what it needs and what it unlocks.
+Every task, for one trader or all of them, with your loyalty to each trader beside its name (PRAPOR II): what you can take now on the left, what you're doing on the right. Pick one to see its objectives pinned on the map, ticks and counts, the keys they need, the community wiki's guide, what it needs and what it unlocks, including the tasks it counts towards ("counts towards 3 Ragman LL2 tasks"). REWARDS lists the experience, standing and skills in a line, the items as pictures with how many, and the trader offers and crafts it opens.
 
-Tick the last objective and the task completes; its follow-ups start by themselves (Settings → Tasks turns that off). Finishing a task also finishes the ones before it. Turn SPLIT off for one list with a chip per state, and click a column header to sort.
+Tick the last objective and the task completes; the tasks it opens show as available, and start when you accept them in game. If the next one needs a higher PMC level or loyalty, a notice says so with SET to update it there and then. Finishing a task also finishes the ones before it. Turn SPLIT off for one list with a chip per state, and click a column header to sort.
 
 ![Tasks](screenshots/tasks.png)
 
@@ -103,7 +103,7 @@ Every item a task or hideout level still needs, how many, and whether it must be
 
 ### Hideout
 
-Every station, with its in-game icon and level (WORKBENCH III). Pick one to see what each level needs: items with counts from your stash, and which stations or skills come first.
+Every station, with its in-game icon and level (WORKBENCH III). Pick one to see what each level needs: items with counts from your stash, and which stations or skills come first. − and + beside each item count what you've obtained without leaving the screen.
 
 ![Hideout](screenshots/hideout.png)
 
@@ -147,7 +147,7 @@ Alt+click any item anywhere in Tardex to slide out its Wiki page over the screen
 
 ### Settings and release notes
 
-Profiles for PvP, PvE and seasons, themes and text size, task options, TarkovTracker sync, the event log, game data and the game logs. After an update, What's New shows what changed; every version's notes are under **Settings → About → Release notes**.
+Profiles for PvP, PvE and seasons, themes and text size, TarkovTracker sync, the event log, game data and the game logs. After an update, What's New shows what changed; every version's notes are under **Settings → About → Release notes**.
 
 Keyboard and mouse: Shift+C completes the task you have open; on the raid view, type to find an item, Enter to count it, Shift+Enter to take one back. Mouse buttons 4 and 5, or Alt+Left and Alt+Right, go back and forward; back closes a slide-out first. Shortcuts only work while Tardex is the window in front, and never while you're typing in a box. **Settings → Keyboard** lists them all.
 
